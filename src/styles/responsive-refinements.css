@@ -4,8 +4,18 @@
 
 @media (max-width: 1000px) {
   .fps-intro {
-    grid-template-columns: 1fr;
-    gap: 30px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "meta"
+      "heading"
+      "summary";
+    row-gap: 28px;
+  }
+
+  .fps-heading,
+  .fps-summary {
+    width: 100%;
+    min-width: 0;
   }
 
   .fps-flow {
@@ -47,7 +57,24 @@
   }
 
   .fps-intro h2 {
-    font-size: clamp(52px, 16vw, 76px);
+    font-size: clamp(44px, 11vw, 68px);
+    line-height: 0.94;
+    letter-spacing: -0.065em;
+    overflow-wrap: break-word;
+  }
+
+  .fps-intro h3 {
+    font-size: clamp(18px, 5vw, 24px);
+    line-height: 1.2;
+  }
+
+  .fps-summary > p {
+    font-size: clamp(16px, 4vw, 19px);
+    line-height: 1.55;
+  }
+
+  .fps-actions {
+    gap: 12px;
   }
 
   .fps-architecture {
@@ -60,7 +87,27 @@
   }
 
   .fps-flow {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .fps-engineering {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .fps-flow-step,
+  .fps-engineering article {
+    min-width: 0;
+  }
+
+  .fps-flow-step {
+    padding: 26px 22px;
+  }
+
+  .fps-engineering article {
+    padding: 24px;
   }
 
   .fps-flow-step,
