@@ -73,6 +73,90 @@ export const fileProcessingSystem = {
   ],
 };
 
+export const techCrunch = {
+  title: "Tech Crunch",
+  subtitle: "AI-Powered Research & News Intelligence",
+  type: "AI Research Platform",
+  status: "Active Development",
+  year: "2026",
+
+  description:
+    "An AI-powered research intelligence platform that brings AI research papers and technology news into one personalized discovery experience. It ingests content, identifies duplicates, clusters related stories, ranks relevant information, and generates AI-assisted summaries.",
+
+  github: "https://github.com/MayankSharma1000/Tech-Crunch",
+  live: "https://tech-crunch.vercel.app",
+
+  tech: [
+    "React",
+    "Vite",
+    "Node.js",
+    "Express.js",
+    "Python",
+    "scikit-learn",
+    "MongoDB",
+    "OpenRouter API",
+    "Docker Compose",
+    "arXiv API",
+    "RSS Feeds",
+  ],
+
+  flow: [
+    {
+      number: "01",
+      title: "Ingestion",
+      text: "Research papers are retrieved through the arXiv API, while technology news enters through configured publisher RSS feeds.",
+    },
+    {
+      number: "02",
+      title: "Processing",
+      text: "Incoming content is normalized, persisted in MongoDB, and checked for duplicates before further processing.",
+    },
+    {
+      number: "03",
+      title: "Intelligence",
+      text: "Related news is clustered using a Python and scikit-learn workflow, while ranking uses profile interests and content signals.",
+    },
+    {
+      number: "04",
+      title: "Personalization",
+      text: "The platform builds a personalized discovery feed and uses an LLM provider through OpenRouter for AI-assisted summaries.",
+    },
+  ],
+
+  engineering: [
+    {
+      number: "01",
+      title: "Multi-source Ingestion",
+      text: "Combines research paper discovery through arXiv with technology news ingestion from configured RSS publisher feeds.",
+    },
+    {
+      number: "02",
+      title: "Content Deduplication",
+      text: "Identifies duplicate content so repeated records do not unnecessarily clutter the discovery experience.",
+    },
+    {
+      number: "03",
+      title: "Python Clustering",
+      text: "Uses a Python service with scikit-learn to identify potentially related news items and group them into clusters.",
+    },
+    {
+      number: "04",
+      title: "Personalized Ranking",
+      text: "Uses profile interests, topic preferences, content signals, and user feedback to prioritize relevant items.",
+    },
+    {
+      number: "05",
+      title: "LLM-assisted Summaries",
+      text: "Integrates an OpenRouter-powered workflow to generate summaries that help users review discovered content.",
+    },
+    {
+      number: "06",
+      title: "Containerized Architecture",
+      text: "Uses Docker Compose to coordinate the frontend and backend services during development and deployment workflows.",
+    },
+  ],
+};
+
 export const smartMoney = {
   title: "SmartMoney",
   subtitle: "Full-Stack Personal Finance Platform",
@@ -192,7 +276,7 @@ export const smartMoney = {
 
 export const projects = [
   {
-    title: "Customer Support Deflector",
+    title: "Mail Support Deflector",
     subtitle: "AI-Powered Email Assistant",
     type: "AI Project",
     image: supportDeflector,
@@ -208,7 +292,7 @@ export const projects = [
       "OpenRouter API",
       "AI Integration",
     ],
-    github: "https://github.com/MayankSharma1000/Gmail-support-deflector",
+    github: "https://github.com/MayankSharma1000/Mail-Support-Deflector",
   },
 ];
 

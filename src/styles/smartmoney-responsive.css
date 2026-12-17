@@ -1,0 +1,201 @@
+/* 15. SMARTMONEY RESPONSIVE RULES */
+
+/* =========================================================
+   SmartMoney Responsive
+   ========================================================= */
+
+@media (max-width: 1000px) {
+  .smartmoney-intro,
+  .smartmoney-story {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .smartmoney-intro {
+    grid-template-areas:
+      "meta"
+      "heading"
+      "summary";
+  }
+
+  .smartmoney-capabilities {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .smartmoney-engineering {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .smartmoney-tabs {
+    overflow-x: auto;
+    display: flex;
+    scrollbar-width: none;
+  }
+
+  .smartmoney-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .smartmoney-tabs button {
+    min-width: 112px;
+  }
+
+  .skill-group {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-group .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .smartmoney-showcase {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+
+  .smartmoney-heading h2 {
+    font-size: clamp(54px, 17vw, 78px);
+  }
+
+  .smartmoney-kicker {
+    flex-wrap: wrap;
+  }
+
+  .smartmoney-browser {
+    border-radius: 22px;
+  }
+
+  .smartmoney-browser-bar {
+    min-height: 52px;
+    grid-template-columns: 1fr auto;
+  }
+
+  .browser-title {
+    display: none;
+  }
+
+  .smartmoney-screen {
+    padding: 7px;
+  }
+
+  .smartmoney-screen img {
+    border-radius: 12px;
+  }
+
+  .smartmoney-gallery-control {
+    grid-template-columns: 40px minmax(0, 1fr) 40px;
+    gap: 8px;
+  }
+
+  .smartmoney-gallery-control > button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .smartmoney-capabilities,
+  .smartmoney-engineering {
+    grid-template-columns: 1fr;
+  }
+
+  .smartmoney-capabilities article,
+  .smartmoney-engineering article {
+    min-height: auto;
+  }
+
+  .smartmoney-story {
+    padding-top: 80px;
+  }
+
+  .smartmoney-engineering article > span {
+    margin-bottom: 28px;
+  }
+
+  .smartmoney-lightbox {
+    padding: 10px;
+  }
+
+  .lightbox-close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .lightbox-content {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .lightbox-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .lightbox-navigation p {
+    display: none;
+  }
+
+  .lightbox-navigation button:last-child {
+    justify-self: end;
+  }
+
+  .skill-group {
+    padding: 22px;
+  }
+
+  .skill-group .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .smartmoney-capabilities {
+    gap: 10px;
+  }
+
+  .skill-group .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-groups {
+  display: grid;
+  gap: 42px;
+}
+
+.skill-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.skill-group-heading > span {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.skill-group-heading h3 {
+  font-size: clamp(24px, 3vw, 34px);
+  letter-spacing: -0.05em;
+}
+
+.skill-group .skills-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 950px) {
+  .skill-group .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skill-group .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

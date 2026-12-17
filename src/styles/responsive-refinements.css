@@ -1,0 +1,108 @@
+/* 19. FILE PROCESSING & GLOBAL RESPONSIVE REFINEMENTS */
+
+/* Responsive additions */
+
+@media (max-width: 1000px) {
+  .fps-intro {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .fps-flow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fps-flow-step:nth-child(2) {
+    border-right: 0;
+  }
+
+  .fps-flow-step:nth-child(-n+2) {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .fps-arrow {
+    display: none;
+  }
+
+  .fps-engineering {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-detail {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    flex-direction: row;
+  }
+
+  .icon-btn {
+    flex-shrink: 0;
+  }
+
+  .fps-intro h2 {
+    font-size: clamp(52px, 16vw, 76px);
+  }
+
+  .fps-architecture {
+    border-radius: 24px;
+  }
+
+  .fps-architecture-header {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .fps-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .fps-flow-step,
+  .fps-flow-step:nth-child(2) {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .fps-flow-step:last-child {
+    border-bottom: 0;
+  }
+
+  .fps-engineering {
+    grid-template-columns: 1fr;
+  }
+
+  .about-principles {
+    grid-template-columns: 1fr;
+  }
+
+  .about-copy p {
+    font-size: 17px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-actions .icon-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+

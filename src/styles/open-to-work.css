@@ -1,0 +1,128 @@
+/* 11. OPEN TO WORK */
+
+/* Open To Work */
+
+.open-work-card {
+  padding: 44px;
+  border: 1px solid var(--border);
+  border-radius: 38px;
+  background:
+    radial-gradient(circle at top right, rgba(41,151,255,0.16), transparent 36%),
+    rgba(255,255,255,0.05);
+}
+
+.open-work-card h2 {
+  max-width: 780px;
+}
+
+.open-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 36px;
+}
+
+.open-work-grid div {
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 26px;
+  background: rgba(0,0,0,0.24);
+}
+
+.open-work-grid svg {
+  font-size: 28px;
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+
+.open-work-grid h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  letter-spacing: -0.04em;
+}
+
+.open-work-grid p {
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 800px) {
+  .open-work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .open-work-card {
+    padding: 28px;
+  }
+}
+
+.project-meta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.project-meta span {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.05);
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+footer {
+  margin-top: 80px;
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer h3 {
+  font-size: 24px;
+  letter-spacing: -0.05em;
+}
+
+footer p,
+footer a {
+  color: var(--muted);
+}
+
+footer a:hover {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  footer {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+.preview-top span {
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.project-preview:hover .preview-top span:nth-child(1) {
+  background: #ff5f57;
+  box-shadow: 0 0 12px rgba(255, 95, 87, 0.75);
+}
+
+.project-preview:hover .preview-top span:nth-child(2) {
+  background: #ffbd2e;
+  box-shadow: 0 0 12px rgba(255, 189, 46, 0.75);
+}
+
+.project-preview:hover .preview-top span:nth-child(3) {
+  background: #28c840;
+  box-shadow: 0 0 12px rgba(40, 200, 64, 0.75);
+}
+
+.project-preview:hover .preview-top span {
+  transform: scale(1.08);
+}
+

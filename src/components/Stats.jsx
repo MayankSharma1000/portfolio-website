@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 function Stats() {
   const stats = [
     {
-      number: "03",
+      number: "04",
       label: "Featured Projects",
       detail: "Full-stack · Backend · AI",
     },
@@ -15,12 +15,12 @@ function Stats() {
     {
       number: "JS",
       label: "Primary Stack",
-      detail: "React · Node · Express",
+      detail: "Node · Express · React",
     },
     {
       number: "DSA",
       label: "Problem Solving",
-      detail: "C++ · Codeforces",
+      detail: "C++ · Codeforces · LeetCode",
     },
   ];
 

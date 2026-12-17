@@ -12,13 +12,13 @@ function FileProcessingShowcase() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.7 }}
       >
-        <div>
-          <div className="fps-kicker">
-            <span>01</span>
-            <span>{fileProcessingSystem.type}</span>
-            <span>{fileProcessingSystem.year}</span>
-          </div>
+        <div className="fps-kicker">
+          <span>01</span>
+          <span>{fileProcessingSystem.type}</span>
+          <span>{fileProcessingSystem.year}</span>
+        </div>
 
+        <div className="fps-heading">
           <h2>{fileProcessingSystem.title}</h2>
           <h3>{fileProcessingSystem.subtitle}</h3>
         </div>

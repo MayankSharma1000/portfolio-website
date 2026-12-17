@@ -9,15 +9,16 @@ import Hero from "./components/Hero.jsx";
 import TechMarquee from "./components/TechMarquee.jsx";
 import Stats from "./components/Stats.jsx";
 import FileProcessingShowcase from "./components/FileProcessingShowcase.jsx";
+import TechCrunchShowcase from "./components/TechCrunchShowcase.jsx";
 import SmartMoneyShowcase from "./components/SmartMoneyShowcase.jsx";
-import Projects from "./components/Projects.jsx";
+import MailSupportShowcase from "./components/MailSupportShowcase.jsx";
 import Skills from "./components/Skills.jsx";
 import About from "./components/About.jsx";
 import OpenToWork from "./components/OpenToWork.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 
-import "./index.css";
+
 
 function App() {
   return (
@@ -32,8 +33,9 @@ function App() {
       <TechMarquee />
       <Stats />
       <FileProcessingShowcase />
+      <TechCrunchShowcase />
+      <MailSupportShowcase />
       <SmartMoneyShowcase />
-      <Projects />
       <Skills />
       <About />
       <OpenToWork />

@@ -1,0 +1,155 @@
+/* 16. SHARED DEVICE MOCKUP INTERACTION */
+
+/* Hero SmartMoney — macOS traffic lights */
+
+.device-top span {
+  transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.device-card:hover .device-top span:nth-child(1) {
+  background: #ff5f57;
+  box-shadow: 0 0 12px rgba(255, 95, 87, 0.75);
+}
+
+.device-card:hover .device-top span:nth-child(2) {
+  background: #ffbd2e;
+  box-shadow: 0 0 12px rgba(255, 189, 46, 0.75);
+}
+
+.device-card:hover .device-top span:nth-child(3) {
+  background: #28c840;
+  box-shadow: 0 0 12px rgba(40, 200, 64, 0.75);
+}
+
+.device-card:hover .device-top span {
+  transform: scale(1.08);
+}
+
+
+/* 16A. LEGACY 2026 REFRESH OVERRIDES — PRESERVE CASCADE ORDER */
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 22px;
+  padding: 9px 13px;
+  border: 1px solid rgba(48, 209, 88, 0.22);
+  border-radius: 999px;
+  background: rgba(48, 209, 88, 0.06);
+  color: var(--soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.availability span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #30d158;
+  box-shadow: 0 0 14px rgba(48, 209, 88, 0.55);
+}
+
+.hero-detail {
+  max-width: 590px;
+  margin-top: 17px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.icon-btn {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+  color: var(--soft);
+  font-size: 18px;
+  transition: 0.25s ease;
+}
+
+.icon-btn:hover {
+  color: white;
+  border-color: rgba(41,151,255,0.5);
+  background: rgba(41,151,255,0.1);
+  transform: translateY(-3px);
+}
+
+.hero-window-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 34px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.hero-window-label i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #30d158;
+  box-shadow: 0 0 14px rgba(48,209,88,0.55);
+}
+
+.terminal-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3px 10px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(0,0,0,0.35);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 11px;
+}
+
+.terminal-card > span {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.terminal-card p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.terminal-card strong {
+  grid-column: 2;
+  color: var(--soft);
+  font-weight: 500;
+}
+
+.stats-section {
+  padding-top: 35px;
+  padding-bottom: 80px;
+}
+
+.stat-card {
+  text-align: left;
+}
+
+.stat-card h3 {
+  font-size: 46px;
+}
+
+.stat-card span {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 12px;
+}
+

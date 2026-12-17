@@ -40,13 +40,13 @@ function SmartMoneyShowcase() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.7 }}
         >
-          <div className="smartmoney-heading">
-            <div className="smartmoney-kicker">
-              <span>02</span>
-              <span>{smartMoney.type}</span>
-              <span>{smartMoney.year}</span>
-            </div>
+          <div className="smartmoney-kicker">
+            <span>04</span>
+            <span>{smartMoney.type}</span>
+            <span>{smartMoney.year}</span>
+          </div>
 
+          <div className="smartmoney-heading">
             <h2>{smartMoney.title}</h2>
             <h3>{smartMoney.subtitle}</h3>
           </div>

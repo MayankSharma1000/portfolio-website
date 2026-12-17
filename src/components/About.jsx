@@ -1,10 +1,11 @@
 function About() {
   return (
     <section className="section about" id="about">
-      <div>
-        <p className="eyebrow">About Me</p>
-        <h2>Engineer first. Stack second.</h2>
-      </div>
+      <p className="eyebrow about-eyebrow">About Me</p>
+
+      <h2 className="about-heading">
+        Engineer first. Stack second.
+      </h2>
 
       <div className="about-copy">
         <p>
