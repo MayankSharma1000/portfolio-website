@@ -1,16 +1,29 @@
-# React + Vite
+# Mayank Sharma: portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A one-page portfolio told as case files. Each project starts with an everyday problem, then shows the app that fixes it, how it works and a working piece to try.
 
-Currently, two official plugins are available:
+1. **Tech Crunch, "Lost in tech news":** follow topics and watch the feed reorder
+2. **Mail Support Deflector, "Still waiting for a reply":** change the shop's rules and see emails decided again
+3. **SmartMoney, "Where did my money go?":** type a purchase and see what is safe to spend
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Press Cmd+K or Ctrl+K to find any project, skill or link.
 
-## React Compiler
+## Run it
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+`npm run build` makes the production version and `npm run lint` checks the code.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Where things are
+
+```
+src/data.js       All the words: cases, skills, education, links
+src/demos/        The working pieces, with their logic in plain .js files
+src/components/   The scenes of the page. Case.jsx holds the order each case is told in
+src/styles.css    All the styles. Each case's colours are set once, by its id
+```
+
+To add a case, add it to `src/data.js`, a demo in `src/components/Case.jsx`, and colours in `src/styles.css`.

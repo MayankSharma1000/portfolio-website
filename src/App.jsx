@@ -1,48 +1,64 @@
-import SmoothScroll from "./components/SmoothScroll.jsx";
-import ScrollProgress from "./components/ScrollProgress.jsx";
-import CursorGlow from "./components/CursorGlow.jsx";
-import FloatingDock from "./components/FloatingDock.jsx";
-import Loader from "./components/Loader.jsx";
-
-import Navbar from "./components/Navbar.jsx";
-import Hero from "./components/Hero.jsx";
-import TechMarquee from "./components/TechMarquee.jsx";
-import Stats from "./components/Stats.jsx";
-import FileProcessingShowcase from "./components/FileProcessingShowcase.jsx";
-import TechCrunchShowcase from "./components/TechCrunchShowcase.jsx";
-import SmartMoneyShowcase from "./components/SmartMoneyShowcase.jsx";
-import MailSupportShowcase from "./components/MailSupportShowcase.jsx";
+import { useEffect, useState } from "react";
+import Case from "./components/Case.jsx";
+import CommandMenu from "./components/CommandMenu.jsx";
+import Credits from "./components/Credits.jsx";
+import Header from "./components/Header.jsx";
+import OpenCase from "./components/OpenCase.jsx";
+import Opening from "./components/Opening.jsx";
 import Skills from "./components/Skills.jsx";
-import About from "./components/About.jsx";
-import OpenToWork from "./components/OpenToWork.jsx";
-import Contact from "./components/Contact.jsx";
-import Footer from "./components/Footer.jsx";
+import { projects } from "./data.js";
 
-
+/* What the end of each case leads to: the next case, or the one still open. */
+const nextAfter = (index) => {
+  const next = projects[index + 1];
+  return next
+    ? { href: `#${next.id}`, title: `Case ${index + 2}: ${next.name}` }
+    : { href: "#file-processing", title: "The case still open" };
+};
 
 function App() {
-  return (
-    <main className="site-shell">
-      <Loader />
-      <SmoothScroll />
-      <ScrollProgress />
-      <CursorGlow />
+  const [menuOpen, setMenuOpen] = useState(false);
 
-      <Navbar />
-      <Hero />
-      <TechMarquee />
-      <Stats />
-      <FileProcessingShowcase />
-      <TechCrunchShowcase />
-      <MailSupportShowcase />
-      <SmartMoneyShowcase />
-      <Skills />
-      <About />
-      <OpenToWork />
-      <Contact />
-      <Footer />
-      <FloatingDock />
-    </main>
+  useEffect(() => {
+    const onKey = (event) => {
+      if (event.key.toLowerCase() === "k" && (event.metaKey || event.ctrlKey)) {
+        event.preventDefault();
+        setMenuOpen(true);
+      }
+    };
+    addEventListener("keydown", onKey);
+    return () => removeEventListener("keydown", onKey);
+  }, []);
+
+  /* A scene plays its entrance once, when it first scrolls into view. */
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.forEach(({ isIntersecting, target }) => {
+          if (!isIntersecting) return;
+          target.classList.add("seen");
+          observer.unobserve(target);
+        }),
+      { rootMargin: "0px 0px -20% 0px" }
+    );
+    document.querySelectorAll(".scene").forEach((scene) => observer.observe(scene));
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <>
+      <Header onFind={() => setMenuOpen(true)} />
+      <main>
+        <Opening />
+        {projects.map((project, index) => (
+          <Case key={project.id} number={index + 1} next={nextAfter(index)} {...project} />
+        ))}
+        <OpenCase />
+        <Skills />
+      </main>
+      <Credits />
+      {menuOpen && <CommandMenu onClose={() => setMenuOpen(false)} />}
+    </>
   );
 }
 

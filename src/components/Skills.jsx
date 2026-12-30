@@ -1,44 +1,49 @@
-// src/components/Skills.jsx
-
-import { motion } from "framer-motion";
-import { skillGroups } from "../data/portfolioData";
+import { useState } from "react";
+import { alsoKnows, projects, skills } from "../data.js";
 
 function Skills() {
+  const [chosen, setChosen] = useState("Applied AI");
+  const usedIn = (uses) => projects.filter(({ id }) => uses[id]);
+  const uses = skills.find(([name]) => name === chosen)[1];
+
   return (
-    <section className="section" id="skills">
-      <div className="section-head">
-        <p className="eyebrow">Technical Stack</p>
-        <h2>Technologies I build with.</h2>
+    <section className="scene lamp skills" id="skills">
+      <div>
+        <h2>Skills on file</h2>
+        <p>Open a drawer to see the cases where I used that skill, and what I used it for.</p>
+        <div className="paper" aria-live="polite">
+          <h3>{chosen}</h3>
+          <dl className="typed">
+            {usedIn(uses).map(({ id, name }) => (
+              <div key={id}>
+                <dt>
+                  <a href={`#${id}`}>{name}</a>
+                </dt>
+                <dd>{uses[id]}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <p>I also work with {alsoKnows}.</p>
       </div>
 
-      <div className="skill-groups">
-        {skillGroups.map((group, groupIndex) => (
-          <motion.article
-            className="skill-group"
-            key={group.title}
-            initial={{ opacity: 0, y: 35 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.55, delay: groupIndex * 0.06 }}
-          >
-            <div className="skill-group-heading">
-              <span>{String(groupIndex + 1).padStart(2, "0")}</span>
-              <h3>{group.title}</h3>
-            </div>
-
-            <div className="skills-grid">
-              {group.skills.map((skill) => (
-                <motion.div
-                  whileHover={{ y: -5 }}
-                  className="skill-pill"
-                  key={skill}
-                >
-                  {skill}
-                </motion.div>
-              ))}
-            </div>
-          </motion.article>
-        ))}
+      <div className="cabinet" role="group" aria-label="Skills">
+        {skills.map(([name, where]) => {
+          const cases = usedIn(where);
+          return (
+            <button key={name} type="button" aria-pressed={name === chosen} onClick={() => setChosen(name)}>
+              <span className="files" aria-hidden="true">
+                {cases.map(({ id }) => (
+                  <i key={id} className={id} />
+                ))}
+              </span>
+              <span className="label">
+                <b>{name}</b>
+                <span className="typed">{cases.length === 1 ? "1 case" : `${cases.length} cases`}</span>
+              </span>
+            </button>
+          );
+        })}
       </div>
     </section>
   );
