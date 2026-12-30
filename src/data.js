@@ -4,7 +4,9 @@ import smartTeen from "./assets/screens/smartmoney-teen.jpg";
 import smartLearn from "./assets/screens/smartmoney-learn.jpg";
 import mailInbox from "./assets/screens/mail-inbox.jpg";
 import mailRules from "./assets/screens/mail-rules.jpg";
-import techHome from "./assets/screens/techcrunch-home.jpg";
+import techForYou from "./assets/screens/techcrunch-for-you.jpg";
+import techNews from "./assets/screens/techcrunch-news.jpg";
+import techResearch from "./assets/screens/techcrunch-research.jpg";
 
 export const profile = {
   email: "ms18ms12@gmail.com",
@@ -51,7 +53,11 @@ export const projects = [
       ["14 days", "of news compared each time stories are grouped"],
     ],
     stack: ["React", "Vite", "Node.js", "Express", "MongoDB", "Python", "scikit-learn", "OpenRouter", "Docker", "GitHub Actions"],
-    screens: [["Front page", techHome, "Tech Crunch front page with its sign-in form"]],
+    screens: [
+      ["For you", techForYou, "Tech Crunch For you page: the top five stories for today, the reader’s interests and trending topics"],
+      ["Industry news", techNews, "Tech Crunch Explore page with today’s AI industry news and a short summary"],
+      ["Research papers", techResearch, "Tech Crunch Explore page with the latest research papers from arXiv"],
+    ],
   },
   {
     id: "mail-support",
