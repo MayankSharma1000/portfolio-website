@@ -7,8 +7,8 @@ function Opening() {
       <h1>Real problems, solved</h1>
       <div className="opening-text">
         <p>
-          I’m Mayank Sharma, a full-stack and backend developer. Here are three everyday problems, and the
-          apps I built to fix them.
+          I’m Mayank Sharma, a software engineer in full-stack and applied AI. Here are three everyday
+          problems, and the apps I built to fix them.
         </p>
         <p className="links">
           <a className="button" href={profile.resume} target="_blank" rel="noreferrer">

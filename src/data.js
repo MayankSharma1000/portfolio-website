@@ -24,7 +24,7 @@ export const projects = [
       "It collects arXiv papers and 23 news feeds every day, groups articles about the same story, writes summaries, and ranks everything for each reader.",
     live: "https://tech-crunch.vercel.app",
     liveNote: "Needs a free account",
-    code: "https://github.com/MayankSharma1000/TechCrunch",
+    code: "https://github.com/MayankSharma1000/Tech-Crunch",
     tryIt: "Follow topics, then like or hide items. The feed reorders with the app’s real weights.",
     story: {
       title: "Lost in tech news",
@@ -154,7 +154,7 @@ export const skills = [
   ["Deployment", { smartmoney: "Vercel and Neon, with CI", "mail-support": "Vercel, no settings needed", "tech-crunch": "Vercel, plus a daily GitHub Actions job" }],
 ];
 
-export const alsoKnows = "C++, data structures and algorithms, HTML, CSS, Mongoose, Git, Postman and prompt engineering";
+export const alsoKnows = "C++, SQL, HTML, CSS, React Router, Mongoose, JWT, Git, Postman, object-oriented programming, and data structures and algorithms";
 
 export const benchProject = {
   name: "File Processing System",
@@ -173,7 +173,8 @@ export const earlierProject = {
 };
 
 export const background = [
-  ["Education", ["B.E. Computer Science Engineering (AI and Machine Learning)", "Chandigarh University, 2020 to 2024"]],
-  ["Certifications", ["NLP with Attention Models", "NLP with Sequence Models", "NLP with Probabilistic Models", "MLOps Tools: MLflow and Hugging Face"]],
-  ["Beyond code", ["Captain of zonal and district football teams, leading 20+ players", "Cleared AFCAT, the Air Force entrance test, three times"]],
+  ["Education", ["B.E. (Honors) Computer Science and Engineering, AI and Machine Learning", "Chandigarh University, 2020 to 2024"]],
+  ["Experience", ["Associate Offshore Recruiter, IMS Group, Ahmedabad", "December 2025 to February 2026"]],
+  ["Certifications", ["NLP with Attention Models", "NLP with Sequence Models", "NLP with Probabilistic Models", "MLOps: MLflow and Hugging Face"]],
+  ["Beyond code", ["Captain of zonal and district football teams, leading 20+ players", "Qualified the AFCAT (three times) and UPSC CDS written exams", "Reached the final stage of the Services Selection Board four times"]],
 ];

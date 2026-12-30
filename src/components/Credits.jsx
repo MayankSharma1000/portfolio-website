@@ -27,7 +27,7 @@ function Credits() {
         ))}
         <div>
           <dt className="typed">Looking for</dt>
-          <dd>A full-stack, backend, frontend or software developer role</dd>
+          <dd>An entry-level software or AI engineering role</dd>
           <dd>Remote, hybrid or on-site, from Ludhiana, Punjab</dd>
         </div>
       </dl>
